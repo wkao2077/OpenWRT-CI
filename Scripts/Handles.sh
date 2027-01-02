@@ -25,7 +25,3 @@ FIX() {
 #关闭GnuTLS的TPM2自动探测，避免引入未声明的TSS2依赖
 GNUTLS_FILE="$FEEDS_PATH/packages/libs/gnutls/Makefile"
 FIX "gnutls" "$GNUTLS_FILE" sed -i '/package.mk/a CONFIGURE_ARGS += --without-tpm2' "$GNUTLS_FILE"
-
-#修改argon主题字体和颜色
-ARGON_FILE="$PACKAGE_PATH/luci-theme-argon/luci-app-argon-config/root/etc/config/argon"
-FIX "theme-argon" "$ARGON_FILE" sed -i "s/primary '.*'/primary '#31a1a1'/g; s/'0.2'/'0.5'/g; s/'none'/'bing'/g; s/'600'/'normal'/g" "$ARGON_FILE"
