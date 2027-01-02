@@ -49,6 +49,7 @@ UPDATE_PACKAGE() {
 UPDATE_PACKAGE "vantage" "anothaDev/luci-theme-vantage" "main"
 UPDATE_PACKAGE "carbon" "mrjoechen/luci-theme-carbon" "main"
 
+UPDATE_PACKAGE "honk" "kenzok8/openwrt-honk" "main"
 UPDATE_PACKAGE "momo" "nikkinikki-org/OpenWrt-momo" "main"
 UPDATE_PACKAGE "nikki" "nikkinikki-org/OpenWrt-nikki" "main"
 
